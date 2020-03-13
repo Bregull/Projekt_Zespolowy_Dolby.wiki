@@ -5,4 +5,11 @@ The structure of this site is as follows:
 - specification
 - example
 
- 
+
+***
+
+# Identations
+- use one single tab for new identation
+-<br>while(1):
+<tab>while(1):
+<tab><tab>print(1)
