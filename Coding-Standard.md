@@ -10,6 +10,6 @@ The structure of this site is as follows:
 
 # Identations
 - use one single tab for new identation
-- while(1):
-<tab>while(1):
+- <br>while(1): <br>
+<tab>while(1): <br>
 <tab><tab>print(1)
