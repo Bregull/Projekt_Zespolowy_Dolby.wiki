@@ -9,7 +9,7 @@ The structure of this site is as follows:
 ***
 
 # Identations
-- use one single tab for new identation
-- <br>while(1): <br>
-<tab>while(1): <br>
-<tab><tab>print(1)
+- use one single tab/four spaces for new identation
+- while(1):
+    while(1): <br>
+        print(1)
