@@ -7,3 +7,4 @@ Used packages:
 - TensorFlow
 - Keras
 - NumPy
+- PyAudio
