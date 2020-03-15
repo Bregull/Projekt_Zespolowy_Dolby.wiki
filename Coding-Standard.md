@@ -11,6 +11,31 @@ example
 
 ***
 
+## Naming Conventions
+### Variables
+- lowercase, divided by an underscore ('_'). Avoid too general names.
+``` python
+user_first_name = 'Jan'
+user_last_name = 'Kowalski'
+user_age = 32
+``` 
+
+### Funtions
+- lowercase, divided by an underscore.
+``` python
+def do_something_useful():
+    return 'ok'
+```
+
+### Classes
+- Class names should follow the UpperCaseCamelCase convention
+``` python
+class TheMostImportantClass():
+    def __init__(self):
+```
+
+***
+
 ###  Identations
 - use **one single tab** or **four spaces** for new identation
 ```python
@@ -62,25 +87,3 @@ import numpy as np
 from scipy import *
 ``` 
 
-## Naming Conventions
-### Variables
-- lowercase, divided by an underscore ('_'). Avoid too general names.
-``` python
-user_first_name = 'Jan'
-user_last_name = 'Kowalski'
-user_age = 32
-``` 
-
-### Funtions
-- lowercase, divided by an underscore.
-``` python
-def do_something_useful():
-    return 'ok'
-```
-
-### Classes
-- Class names should follow the UpperCaseCamelCase convention
-``` python
-class TheMostImportantClass():
-    def __init__(self):
-```
