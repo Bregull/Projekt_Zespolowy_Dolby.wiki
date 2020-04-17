@@ -30,7 +30,7 @@ def do_something_useful():
 ### Classes
 - Class names should follow the UpperCaseCamelCase convention
 ``` python
-class TheMostImportantClass():
+class TheMostImportantClass:
     def __init__(self):
 ```
 
